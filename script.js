@@ -15,7 +15,7 @@
   const updateMainDemo=(key)=>{const d=demos[key];if(!d)return;const map={question:'demo-question',title:'demo-title',copy:'demo-copy',r1:'r1',r2:'r2',r3:'r3'};Object.entries(map).forEach(([k,id])=>{const el=document.getElementById(id);if(el)el.textContent=d[k==='question'?'q':k==='title'?'t':k==='copy'?'c':k];});};
   document.querySelectorAll('.question-chip').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.question-chip').forEach(b=>b.classList.remove('active'));btn.classList.add('active');updateMainDemo(btn.dataset.key);}));
 
-  const billing={annual:{pro:'24,92',premium:'41,58',pn:'R$ 299 cobrados uma vez por ano',prn:'R$ 499 cobrados uma vez por ano'},monthly:{pro:'29,90',premium:'49,90',pn:'cobrado mensalmente',prn:'cobrado mensalmente'}};
+  const billing={annual:{pro:'16,58',premium:'24,92',pn:'R$ 199 cobrados uma vez por ano',prn:'R$ 299 cobrados uma vez por ano'},monthly:{pro:'19,90',premium:'29,90',pn:'cobrado mensalmente',prn:'cobrado mensalmente'}};
   document.querySelectorAll('[data-billing]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-billing]').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const d=billing[btn.dataset.billing];document.getElementById('pro-price').textContent=d.pro;document.getElementById('premium-price').textContent=d.premium;document.getElementById('pro-note').textContent=d.pn;document.getElementById('premium-note').textContent=d.prn;}));
 
   const modal=document.getElementById('demo');
@@ -26,7 +26,6 @@
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.hidden)closeDemo();});
   document.querySelectorAll('[data-modal-demo]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-modal-demo]').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const d=demos[btn.dataset.modalDemo];document.getElementById('modal-question').textContent=d.q;document.getElementById('modal-title').textContent=d.t;document.getElementById('modal-copy').textContent=d.c;document.getElementById('modal-r1').textContent=d.r1;document.getElementById('modal-r2').textContent=d.r2;document.getElementById('modal-r3').textContent=d.r3;}));
 
-  document.querySelectorAll('.js-start').forEach(a=>a.addEventListener('click',()=>{if(a.getAttribute('href')==='#comecar'){/* internal flow placeholder: replace href with the real onboarding URL before launch */}}));
 
   var stickyCta=document.querySelector('.mobile-sticky-cta');
   var comoSec=document.getElementById('como');

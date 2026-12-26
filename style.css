@@ -176,3 +176,5 @@ section[id]{scroll-margin-top:112px}
 .bank-more{flex-direction:column!important;gap:1px;background:#eaf7ee!important;border-color:#c9e9d3!important}
 .bank-more strong{font-size:17px;color:#128b40;line-height:1;letter-spacing:-.02em}
 .bank-more span{font-size:9px;color:#3f7a54;text-transform:uppercase;letter-spacing:.03em;font-weight:700}
+.section-head .trial-note{font-size:15px;margin-top:12px;color:#17a851;font-weight:650}.footer-legal{display:flex;gap:18px}.footer-legal a{color:#aabbb0;text-decoration:underline;text-underline-offset:3px}.footer-legal a:hover{color:white}.footer-legal a:focus-visible,.footer-col a:focus-visible{outline:2px solid #55dc88;outline-offset:3px;border-radius:3px}
+@media(max-width:720px){.footer{padding-bottom:96px}.footer-legal{gap:16px}}
